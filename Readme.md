@@ -40,7 +40,7 @@ These are already included in most ROS 2 installations.
 
 2. **Clone or copy this package** into the `src` folder:
    ```bash
-   git clone https://github.com/yourusername/minimal_examples.git
+   git clone https://github.com/AnisRajhi/cpp_pubsub.git
    ```
 
 3. **Source ROS 2** (replace `jazzy` with your ROS 2 distro):
